@@ -10,12 +10,7 @@ A SCIM Bridge connector that lets Entra ID provision users and groups into MyTar
 
 ## Packages
 
-The SCIM Bridge packages come from the feed in `nuget.config`, GitHub Packages, which needs a token to install:
-
-- **On your machine and for `docker build`:** put a GitHub personal access token (classic) with the `read:packages` scope in the environment variable `SCIMBRIDGE_FEED_TOKEN`.
-- **In GitHub Actions:** give this repository access in the settings of each `ScimBridge.*` package (Manage Actions access), or store such a token as the repository secret `SCIMBRIDGE_FEED_TOKEN`.
-
-The version is `ScimBridgeVersion` in `Directory.Build.props`.
+The SCIM Bridge packages come from nuget.org. Their version is `ScimBridgeVersion` in `Directory.Build.props`.
 
 ## Develop
 
@@ -50,7 +45,7 @@ Attributes not in the table are accepted and ignored, so Entra can send more tha
 ## Run
 
 ```bash
-docker build --secret id=feed_token,env=SCIMBRIDGE_FEED_TOKEN -f src/MyTarget.Host/Dockerfile -t mytarget-scim-bridge .
+docker build -f src/MyTarget.Host/Dockerfile -t mytarget-scim-bridge .
 docker run -p 8080:8080 \
   -e Scim__Auth__BearerTokens__0=<secret for Entra> \
   -e MyTarget__BaseUrl=https://mytarget.example -e MyTarget__ApiKey=... \
