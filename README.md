@@ -53,3 +53,7 @@ docker run -p 8080:8080 \
 ```
 
 In Entra: Enterprise applications → New application → non-gallery app → Provisioning → Automatic, Tenant URL `https://<host>/scim/v2`, Secret Token as above.
+
+## License
+
+[MIT](LICENSE)
