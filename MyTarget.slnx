@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MyTarget.Connector/MyTarget.Connector.csproj" />
+    <Project Path="src/MyTarget.Host/MyTarget.Host.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MyTarget.Connector.Tests/MyTarget.Connector.Tests.csproj" />
+  </Folder>
+</Solution>
