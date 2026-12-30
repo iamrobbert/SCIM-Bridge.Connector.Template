@@ -10,6 +10,7 @@ updates:
       scim-bridge:
         patterns: ["ScimBridge.*"]
       nuget-minor-and-patch:
+        exclude-patterns: ["ScimBridge.*"]
         update-types: [minor, patch]
     ignore:
       # These follow the .NET version, so their major version moves together with TargetFramework.
