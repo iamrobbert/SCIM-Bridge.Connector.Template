@@ -1,0 +1,28 @@
+name: rename
+
+# Checks that rename.cs still works. It deletes this workflow too.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+      - run: dotnet run rename.cs Acme
+      - name: Check that nothing of the template is left
+        run: |
+          if grep -rniE 'mytarget|rename\.cs|<!-- /?template' . --exclude-dir=.git || find . -iname '*mytarget*' | grep .; then
+            echo "::error::rename.cs left the lines or files above"
+            exit 1
+          fi
+      - run: dotnet build -c Release
