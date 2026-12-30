@@ -11,7 +11,7 @@ dotnet run rename.cs Acme
 
 That replaces `MyTarget` everywhere, in file names too. It also removes this section, the script and the template's license, so add a license of your own. Then commit the result.
 
-[Writing a connector](https://github.com/iamrobbert/SCIM-Bridge/blob/main/docs/writing-a-connector.md) explains the rest. To change the template itself, open a pull request in [SCIM-Bridge](https://github.com/iamrobbert/SCIM-Bridge/tree/main/templates): this repository is generated from there.
+[Writing a connector](https://github.com/iamrobbert/SCIM-Bridge/blob/main/docs/writing-a-connector.md) explains the rest.
 <!-- /template -->
 
 A SCIM Bridge connector that lets Entra ID provision users and groups into MyTarget.
@@ -24,7 +24,7 @@ A SCIM Bridge connector that lets Entra ID provision users and groups into MyTar
 
 ## Packages
 
-The SCIM Bridge packages come from nuget.org. Their version is `ScimBridgeVersion` in `Directory.Build.props`.
+The SCIM Bridge packages come from nuget.org. Their version is `ScimBridgeVersion` in `Directory.Build.props`, and Dependabot opens a pull request when there is a new one.
 
 ## Develop
 

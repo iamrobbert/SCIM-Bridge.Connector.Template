@@ -1,5 +1,5 @@
 // Names this connector after your target system: dotnet run rename.cs Acme
-// Gives the same files as "dotnet new scimbridge-connector -n Acme", then deletes itself.
+// Renames files, folders and their contents, and removes what is only about the template, this script included.
 
 using System.Text;
 using System.Text.RegularExpressions;
@@ -22,6 +22,7 @@ if (!File.Exists(Path.Combine(root, $"{Placeholder}.slnx")))
 }
 
 File.Delete(Path.Combine(root, "rename.cs"));
+File.Delete(Path.Combine(root, ".github", "workflows", "rename.yml"));
 
 // The template's license names the template's author. Keep the file if it was already replaced.
 var license = Path.Combine(root, "LICENSE");
