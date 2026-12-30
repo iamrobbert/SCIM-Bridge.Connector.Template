@@ -3,6 +3,8 @@ version: 2
 updates:
   - package-ecosystem: nuget
     directory: /
+    commit-message:
+      prefix: "build(deps)"
     schedule:
       interval: daily
     groups:
@@ -19,6 +21,8 @@ updates:
 
   - package-ecosystem: github-actions
     directory: /
+    commit-message:
+      prefix: "ci(deps)"
     schedule:
       interval: weekly
     groups:
