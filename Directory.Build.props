@@ -5,6 +5,6 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <InvariantGlobalization>true</InvariantGlobalization>
-    <ScimBridgeVersion>0.0.1</ScimBridgeVersion>
+    <ScimBridgeVersion>0.0.2</ScimBridgeVersion>
   </PropertyGroup>
 </Project>
