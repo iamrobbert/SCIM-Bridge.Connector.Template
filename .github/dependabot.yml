@@ -3,6 +3,8 @@ version: 2
 updates:
   - package-ecosystem: nuget
     directory: /
+    commit-message:
+      prefix: "build(deps)"
     schedule:
       interval: daily
     groups:
@@ -10,6 +12,7 @@ updates:
       scim-bridge:
         patterns: ["ScimBridge.*"]
       nuget-minor-and-patch:
+        exclude-patterns: ["ScimBridge.*"]
         update-types: [minor, patch]
     ignore:
       # These follow the .NET version, so their major version moves together with TargetFramework.
@@ -18,6 +21,8 @@ updates:
 
   - package-ecosystem: github-actions
     directory: /
+    commit-message:
+      prefix: "ci(deps)"
     schedule:
       interval: weekly
     groups:
