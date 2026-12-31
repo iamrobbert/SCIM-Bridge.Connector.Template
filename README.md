@@ -70,7 +70,7 @@ In Entra: Enterprise applications → New application → non-gallery app → Pr
 
 ## Commit messages
 
-Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), such as `fix: handle an empty name`. CI checks the title and every commit of a pull request.
+Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), such as `fix: handle an empty name`. CI checks the title of a pull request, which becomes the commit on `main`.
 
 <!-- template -->
 ## License
